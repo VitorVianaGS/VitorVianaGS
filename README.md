@@ -4,7 +4,7 @@
 
 # Vitor Gabriel de Souza Viana
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6¢er=true&vCenter=true&width=750&lines=Software+Developer+%26+Data+Analyst+%F0%9F%92%BB;Desenvolvimento+Backend+%E2%9A%99%EF%B8%8F;Automa%C3%A7%C3%A3o+e+Intelig%C3%AAncia+Artificial+%F0%9F%A4%96;An%C3%A1lise+de+Dados+%F0%9F%93%8A;Aprender.+Construir.+Evoluir.+%F0%9F%9A%80" alt="Apresentação animada de Vitor" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6¢er=true&vCenter=true&width=750&lines=Software+Developer+%F0%9F%8E%93;Desenvolvimento+Backend+%E2%9A%99%EF%B8%8F;Automa%C3%A7%C3%A3o+e+Intelig%C3%AAncia+Artificial+%F0%9F%A4%96;An%C3%A1lise+de+Dados+%F0%9F%93%8A;Aprender.+Construir.+Evoluir.+%F0%9F%9A%80" alt="Apresentação animada de Vitor" />
 
 
 <p>
